@@ -1,0 +1,53 @@
+{
+    "name": "mphpmaster/laravel-nova-sanadwa-whatsapp",
+    "description": "WhatsApp for Laravel and Nova: SanadWA / UltraMsg drivers, notification channel with template fallback, signed webhooks, message log, conversations, contacts and a diagnostics page. Arabic and English.",
+    "keywords": ["laravel", "nova", "whatsapp", "sanadwa", "ultramsg", "notifications", "webhook", "arabic"],
+    "homepage": "https://github.com/mPhpMaster/laravel-nova-sanadwa-whatsapp",
+    "license": "MIT",
+    "authors": [
+        {"name": "mPhpMaster", "homepage": "https://github.com/mPhpMaster"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/notifications": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "suggest": {
+        "laravel/nova": "^5.0 for the log, conversations and contacts resources and the diagnostics page",
+        "spatie/laravel-permission": "Creates the package permissions (viewAnyWhatsappLog, whatsapp.send, ...) on migrate"
+    },
+    "autoload": {
+        "psr-4": {
+            "MPhpMaster\\NovaSanadwaWhatsApp\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MPhpMaster\\NovaSanadwaWhatsApp\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MPhpMaster\\NovaSanadwaWhatsApp\\WhatsAppServiceProvider"
+            ],
+            "aliases": {
+                "WhatsApp": "MPhpMaster\\NovaSanadwaWhatsApp\\Facades\\WhatsApp"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
